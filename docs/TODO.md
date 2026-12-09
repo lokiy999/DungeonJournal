@@ -74,6 +74,10 @@ ZG 38, LBRS 35, UBRS 25, SM 20, Onyxia 1 (Onyxian Warder). MC and BWL trash have
   Bite 16128, Thunderclap 15588, Slowing Poison 7992.
 - **13 creature IDs from pfQuest only** (classic IDs): the Emerald Dragons, the world bosses, Urok Doomhowl,
   Renataki, Wushoolay (list in HISTORY.md section 6). Confirm from a log of those fights.
+- **Brigitte (SM) is missing her melee adds:** 2 packs of 4 come from behind the wooden wall in phase 1 (every
+  ~45 sec, Lokiy unchecked; each pack goes for one player, possibly her target). SM.lua only has the
+  Scarlet Sharpshooters. Needs the adds' name and abilities. Also unknown: the horses that charge 2 of the 3
+  lanes in phase 2, and her charge interval (Lokiy: probably Trampling Charge + Crash).
 - A handful of lines still say "needs testing" / "unconfirmed" (MC 2, SM 2, LBRS 1, UBRS 1).
 
 ## Portraits and icons

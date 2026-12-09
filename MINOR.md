@@ -18,3 +18,5 @@ One line per change under its date (`## YYYY-MM-DD`), newest date at the bottom.
   match: Lady Hederine (has data), the BWL wording pass (done) and MC's Double Attack / Fire Nova (filled) are off
   the list. References updated in CLAUDE.md, AGENTS.md, SPELL_DATA_WORKFLOW.md and raid-file comments;
   `raids/` -> `Raids/` in the docs (the folder's real name).
+- docs/TODO.md: Brigitte's missing melee adds, the phase 2 horses and her charge interval (found while writing her
+  tactics with Lokiy).
