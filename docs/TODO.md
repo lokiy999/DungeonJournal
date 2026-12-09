@@ -22,7 +22,7 @@ Shield Toss Return (see [CLAUDE.md](../CLAUDE.md)).
   wording. Don't clean it up until confirmed.
 - **Krixix → Death Ray** (BWL): the data gives a 30 sec stun, unusually long. Worth a look in game.
 
-## spellIds (99 abilities)
+## spellIds (100 abilities)
 
 The addon doesn't read `spellId`; it's the key for db.lokiy.dev.
 
@@ -38,6 +38,8 @@ The addon doesn't read `spellId`; it's the key for db.lokiy.dev.
     Sorcerer, Loksey, Brigitte (3), Herod.
   - UBRS (1): Blackhand Iron Guard's Defensive Stance (only the passive 7376 is known).
   - ZG (4): Razzashi Raptor's Infected Bite (24339 / 16128), Mandokir, Jin'do, Azus.
+- **Vishas' aura** (added 2026-12-09 from Lokiy): no spellId and no real name yet; listed as "Aura" with
+  the temp icon.
 
 ## `X` left in ability lines (10)
 
@@ -82,8 +84,8 @@ ZG 38, LBRS 35, UBRS 25, SM 20, Onyxia 1 (Onyxian Warder). MC and BWL trash have
 
 ## Portraits and icons
 
-- 51 entries use the `Interface\Icons\temp` placeholder: ZG 12, LBRS 10, UBRS 10, World Bosses 6, MC 5,
-  Emerald Dragons 4, SM 2, BWL 1, Onyxia 1.
+- 52 entries use the `Interface\Icons\temp` placeholder: ZG 12, LBRS 10, UBRS 10, World Bosses 6, MC 5,
+  Emerald Dragons 4, SM 3, BWL 1, Onyxia 1.
 - The eight BWL boss portraits point at `Icons/*.blp` files that don't exist (AGENTS.md "Known Issues").
 
 ## Code / UI ideas (test in game before they land)

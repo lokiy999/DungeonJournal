@@ -1273,6 +1273,13 @@ local SM_BOSSES = {
             spellId = 35900,
             icon = "Interface\\Icons\\INV_Gauntlets_04",
             lines = {"Pummel the target for 1150 to 1450 damage. It also interrupts spellcasting and prevents any spell in that school from being cast for 5 seconds."}
+        }, {
+            -- CHANGED 2026-12-09 (Lokiy, in game): new mechanic. spellId and real name unknown (see docs/TODO.md).
+            name = "Aura",
+            icon = "Interface\\Icons\\temp",
+            warning = true,
+            lines = {"Players close to Vishas deal 50% less damage but can be healed.",
+                     "Players far from him deal full damage but cannot be healed."}
         }}
     },
 

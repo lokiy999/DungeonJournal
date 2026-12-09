@@ -24,3 +24,4 @@ One line per change under its date (`## YYYY-MM-DD`), newest date at the bottom.
   (range unconfirmed) and its growing radius; Blades of Light does leave a bleed.
 - SM Herod: Bladestorm 50% weapon damage confirmed and 2.7 sec cast added; Echo Clap radius 50 yards (was 30?). From Lokiy in game.
 - SM Brother Michael (Lokiy, in game): Grip Break hits everyone within 5 yards; Thorned Roots notes the explosion is currently bugged.
+- SM Vishas (Lokiy, in game): added his aura (near: -50% damage, can be healed; far: full damage, no healing); spellId and name open in docs/TODO.md.
