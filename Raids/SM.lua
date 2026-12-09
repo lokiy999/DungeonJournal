@@ -1475,7 +1475,8 @@ local SM_BOSSES = {
             name = "Blink",
             spellId = 35956,
             icon = "Interface\\Icons\\Spell_Arcane_Blink",
-            lines = {"After phase swap, Doan teleports a short distance."}
+            -- CHANGED 2026-12-09 (Lokiy, in game): he loses his threat after the Blink.
+            lines = {"After phase swap, Doan teleports a short distance and loses his threat."}
         }, {
             name = "Evocation",
             spellId = 35968,
