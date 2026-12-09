@@ -26,3 +26,6 @@ One line per change under its date (`## YYYY-MM-DD`), newest date at the bottom.
 - SM Brother Michael (Lokiy, in game): Grip Break hits everyone within 5 yards; Thorned Roots notes the explosion is currently bugged.
 - SM Vishas (Lokiy, in game): added his aura (near: -50% damage, can be healed; far: full damage, no healing); spellId and name open in docs/TODO.md.
 - SM Doan (Lokiy, in game): Blink - he loses his threat after it.
+- Three `X` lines settled from lokiy.dev/spells: Recklessness 13847 (LBRS Bloodaxe Veteran, MC Sulfuron) reduces
+  armor by 35% (not resistances) and gives fear immunity; LBRS Flamecrack 15743 has no stun (0 sec), only the
+  knockback, 20 yd. Spectral Assassin's pulse and True Fulfillment's third effect stay open (not in the data).

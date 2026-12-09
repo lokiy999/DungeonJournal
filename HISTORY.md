@@ -142,7 +142,7 @@ Details for each item: [docs/TODO.md](docs/TODO.md) (checked against the raid fi
 - **In game (Lokiy):** Trash tab without World Bosses / Emerald Dragons; Prophecy: Doppelganger and Instability;
   Lava Spawn Fireball damage; Incinerate's "25(%)?" wording; Krixix Death Ray's 30 sec stun.
 - **spellId for 99 abilities:** 76 in `SPELLID_OPEN.md`, 23 with a `-- spellId: uncertain` note.
-- **`X` in 10 ability lines** (BWL 2, LBRS 2, MC 1, SM 1, UBRS 2, ZG 2): not in the spell data, need a log or
+- **`X` in 7 ability lines** (BWL 2, SM 1, UBRS 2, ZG 2): not in the spell data, need a log or
   testing.
 - **Trash `stats` are `"X"` for 119 mobs** (ZG 38, LBRS 35, UBRS 25, SM 20, Onyxia 1).
 - **Untested:** Lethon / Emeriss / Taerar stats copy Ysondre's; BWL trash flags / roles / stats; trash pull order

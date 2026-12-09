@@ -111,7 +111,8 @@ local LBRS_TRASH_MOBS = {
             spellId = 15743,
             icon = "Interface\\Icons\\Spell_Fire_Fire",
             warning = true,
-            lines = {"Inflicts 1250 Fire damage to all enemies in a selected area, knocking them back and stunning them for X seconds."}
+            -- CHANGED 2026-12-09: spell 15743 (lokiy.dev/spells) has no stun aura and a 0 sec duration ("stunning them for 0 ms"), only the knockback; was "...and stunning them for X seconds".
+            lines = {"Inflicts 1250 Fire damage to all enemies in a 20 yard area, knocking them back."}
         }}
     },
 
@@ -228,7 +229,8 @@ local LBRS_TRASH_MOBS = {
             icon = "Interface\\Icons\\Ability_CriticalStrike",
             -- CHANGED: Description_enUS empty in Spell.xlsx for spell ID 13847 - not reverse-engineered from raw effect codes (likely a self-buff based on the name).
             -- CHANGED 2026-09-29: from Spell.csv (spell 13847).
-            lines = {"Increases the caster's critical strike chance by 100% and reduces its resistances by 35% for 15 seconds. Also grants an immunity (aura 38) - X, which one is unconfirmed."}
+            -- CHANGED 2026-12-09: spell 13847 (lokiy.dev/spells): the -35% is Physical resistance = armor, the aura 38 immunity is fear (client tooltip "Immune to fear effects"); was "reduces its resistances by 35% ... an immunity (aura 38) - X".
+            lines = {"Increases the caster's critical strike chance by 100%, reduces its armor by 35% and makes it immune to fear effects for 15 seconds."}
         }}
     },
 

@@ -41,15 +41,12 @@ The addon doesn't read `spellId`; it's the key for db.lokiy.dev.
 - **Vishas' aura** (added 2026-12-09 from Lokiy): no spellId and no real name yet; listed as "Aura" with
   the temp icon.
 
-## `X` left in ability lines (10)
+## `X` left in ability lines (7)
 
 None of these are in the spell data (already checked); they need a log or in-game testing.
 
 - BWL: Grethok the Controller (Razorgore add) → **Dominate Mind**: max level and duration. Firemaw → **Flame
   Rifts**: what the orbs do.
-- LBRS: Bloodaxe Evoker → **Flamecrack**: stun duration. Bloodaxe Veteran → **Recklessness**: which immunity
-  (aura 38).
-- MC: Sulfuron → **Recklessness**: which immunity (aura 38).
 - SM: Doan (Frost) → Chilled to the Bone → **Frozen Solid**: Frost damage per tick and tick interval.
 - UBRS: Spectral Assassin → stun with a 1 sec pulse: what each pulse does. Drakkisath → **True Fulfillment**:
   its third effect (a 100000 casting-speed modifier, looks like a sentinel).

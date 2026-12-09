@@ -552,7 +552,8 @@ local MC_BOSSES = {
             spellId = 13847,
             icon = "Interface\\Icons\\Ability_CriticalStrike",
             warning = true,
-            lines = {"Increases the caster's critical strike chance by 100% and reduces its resistances by 35% for 15 seconds. Also grants an immunity (aura 38) - X, which one is unconfirmed. Which stance uses it is unconfirmed."}
+            -- CHANGED 2026-12-09: spell 13847 (lokiy.dev/spells): the -35% is Physical resistance = armor, the aura 38 immunity is fear (client tooltip "Immune to fear effects"); was "reduces its resistances by 35% ... an immunity (aura 38) - X".
+            lines = {"Increases the caster's critical strike chance by 100%, reduces its armor by 35% and makes it immune to fear effects for 15 seconds. Which stance uses it is unconfirmed."}
         }, {
             name = "Drain Life",
             spellId = 34479,
