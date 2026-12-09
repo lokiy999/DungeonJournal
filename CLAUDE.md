@@ -18,8 +18,8 @@ advice.
 ## Key files
 
 - `DungeonJournal.lua` — config, `BOSS_FLAGS`, UI construction, rebuild functions.
-  `RAIDS` is `DungeonJournal_Raids`, built up by the files in `raids/`.
-- `raids/*.lua` — one file per raid (`MC.lua`, `BWL.lua`, `ZG.lua`, `SM.lua`,
+  `RAIDS` is `DungeonJournal_Raids`, built up by the files in `Raids/`.
+- `Raids/*.lua` — one file per raid (`MC.lua`, `BWL.lua`, `ZG.lua`, `SM.lua`,
   `LBRS.lua`, `UBRS.lua`, plus `Onyxia.lua`, `WorldBosses.lua`,
   `EmeraldDragons.lua`),
   each `table.insert`-ing its raid table into the shared `DungeonJournal_Raids`
@@ -28,6 +28,9 @@ advice.
 - `Icons/*.blp` — portrait textures actually loaded in-game.
 - `SPELL_DATA_WORKFLOW.md` + `tools/*.py` — how ability numbers are filled from the
   client's Spell.csv (external reader folder), with every file path and step.
+- Docs: `HISTORY.md` (real changes + a short "Still open"), `MINOR.md` (minor changes), `docs/TODO.md`
+  (open items in detail), `docs/TODO_DONE.md` (notes from every data pass up to 2026-12-09),
+  `SPELLID_OPEN.md` (abilities without a spellId).
 - `Spell.xlsx`, `mob_abilities_summary.txt`, `V+ Lists.xlsx`, `Tips_Tricks*.docx` — research-only
   reference files, not loaded by the addon. The raw `WoWCombatLog.txt` (4.2 GB) now lives in
   `C:\Users\Leon_\Documents\WoW Website Project\logs\WoWCombatLog 2026-08-09.txt`.
@@ -45,12 +48,12 @@ luac -p DungeonJournal.lua   # syntax check, if a Lua 5.1-ish binary is availabl
 Otherwise: copy into a client's `Interface\AddOns\`, `/reload`, run `/clicky`,
 and manually exercise the tree, both nav tabs, and scrolling.
 
-**Always verify brace balance after editing a raid file** (each `raids/*.lua`
+**Always verify brace balance after editing a raid file** (each `Raids/*.lua`
 is one big table literal, so a missing `}` breaks the addon silently at load):
 
 ```bash
-grep -o '{' raids/MC.lua | wc -l
-grep -o '}' raids/MC.lua | wc -l
+grep -o '{' Raids/MC.lua | wc -l
+grep -o '}' Raids/MC.lua | wc -l
 ```
 
 Balanced braces aren't enough: a field added after a line with no trailing comma

@@ -30,7 +30,7 @@ local SM_BOSS_ORDER = {
 -- against Spell.xlsx by exact Spell ID for icons/descriptions. Pull
 -- order/grouping is NOT known from that log (it's a flat event list, no
 -- pull boundaries), so this is just every distinct mob that logged an
--- ability, in no particular order - see TODO_Raid_Data.md.
+-- ability, in no particular order - see docs/TODO_DONE.md.
 local SM_TRASH_ORDER = {
     "scarlet_soldier",
     "scarlet_guardsman",
@@ -46,7 +46,7 @@ local SM_TRASH_ORDER = {
     -- CHANGED: Scarlet Trainee removed from trash - confirmed to be
     -- Herod's death-summon add instead (see his boss entry).
     -- CHANGED: trash packs have no "adds" UI (unlike bosses - see
-    -- TODO_Raid_Data.md), so Beastmaster and its Hound are listed as two
+    -- docs/TODO_DONE.md), so Beastmaster and its Hound are listed as two
     -- separate, ungrouped trash pulls rather than a merged pack.
     "scarlet_tracking_hound",
     "scarlet_beastmaster",

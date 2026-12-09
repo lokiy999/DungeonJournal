@@ -43,7 +43,7 @@ local ZG_BOSS_ORDER = {
 -- Spell.xlsx by exact Spell ID for icons/descriptions. Pull order/grouping
 -- is NOT known from that log (it's a flat event list, no pull boundaries),
 -- so this is just every distinct mob that logged an ability, in no
--- particular order - see TODO_Raid_Data.md.
+-- particular order - see docs/TODO_DONE.md.
 -- CHANGED: Ohgan (Mandokir's mount), Shade of Jin'do, and Spawn of Mar'li
 -- moved out of trash - they're adds of Mandokir/Jin'do/Mar'li respectively,
 -- see those boss entries below. Jungle Toad moved into Hakkari Witch
@@ -1521,7 +1521,7 @@ local ZG_BOSSES = {
         -- listed here as an add for now (a real second-boss relationship,
         -- but the addon doesn't yet have a way to model "fought together as
         -- one encounter" for a boss + its own mount the way it does for
-        -- Thekal's zealots - see TODO_Raid_Data.md).
+        -- Thekal's zealots - see docs/TODO_DONE.md).
         adds = {{
             name = "Ohgan",
             npcId = 14988,

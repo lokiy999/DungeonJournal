@@ -3,7 +3,7 @@
 How ability numbers (damage, durations, tick intervals, radii, target counts) get
 filled into `Raids/*.lua` from the client's own spell table instead of guesswork.
 First used 2026-09-29 for MC, BWL, Onyxia, ZG, UBRS and LBRS - see
-[TODO_Raid_Data.md](TODO_Raid_Data.md) for what was filled and what is still open.
+[docs/TODO_DONE.md](docs/TODO_DONE.md) for what was filled and [docs/TODO.md](docs/TODO.md) for what is still open.
 
 ## Files and paths
 
@@ -14,7 +14,7 @@ First used 2026-09-29 for MC, BWL, Onyxia, ZG, UBRS and LBRS - see
 | Spell.csv reader (external, not in this repo) | `C:\Users\Leon_\Documents\WoW Website Project\projects\Spell.csv reader\` - `sp.py`, `gen_custom_spell_tooltips.py`, `README.md` |
 | Client spell tables | `...\Spell.csv reader\CSV's\` - `Spell.csv`, `SpellDuration.csv`, `SpellRadius.csv`, `SpellIcon.csv` |
 | Helper scripts (this repo) | `tools/propose.py`, `tools/dump.py`, `tools/scaling.py`, `tools/apply_lines.py` |
-| Notes on what's done / open | `TODO_Raid_Data.md` |
+| Notes on what's done / open | `MINOR.md` (what was filled) / `docs/TODO.md` (still open) |
 
 The `tools/` scripts find the reader through the `SPELL_READER` environment variable,
 defaulting to the Desktop path above. They find this repo relative to themselves, so run
@@ -52,7 +52,7 @@ To let Claude read the reader folder without asking each time, it's listed under
    One-off edits are fine to do by hand instead - keep the same comment style.
 6. **Verify.** Brace balance for every edited file:
    `grep -o '{' Raids/ZG.lua | wc -l` and the same for `}` - the counts must match.
-7. **Record it** in `TODO_Raid_Data.md`: what was filled, what's still `X`, and why.
+7. **Record it:** what was filled in `MINOR.md`; what's still `X`, and why, in `docs/TODO.md`.
 8. **Don't commit yet.** The user tests in-game with `/reload` first (see CLAUDE.md).
 
 ## Reading Spell.csv - what the reader's README doesn't cover

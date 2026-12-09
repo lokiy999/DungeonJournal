@@ -1,8 +1,18 @@
-# Raid data - abilities/stats still needing real numbers
+# Done — notes from every DungeonJournal data pass (to 2026-12-09)
+
+This was `TODO_Raid_Data.md`, which grew from a list of open items into a log of every data pass. Split on
+2026-12-09: what is still open now lives in [TODO.md](TODO.md) (checked against the raid files that day); this
+file keeps the notes as they were written. Items below that say "still open", "X" or "needs testing" may have
+been filled since: TODO.md is the current list. New data passes are logged in `MINOR.md` (or `HISTORY.md` for
+code changes), not here.
+
+---
+
+## Original intro (2026-08-12)
 
 Snapshot as of 2026-08-12. Each item below has an `X` placeholder (or a
 guessed description with no matching entry in `Spell.xlsx`) - fill in
-from in-game testing, don't guess numbers (see [CLAUDE.md](CLAUDE.md)).
+from in-game testing, don't guess numbers (see [CLAUDE.md](../CLAUDE.md)).
 
 **Consistency pass 2026-08-29** - reconciled this file against the current
 raid files. State now: **Molten Core trash** is fully filled except the four
@@ -160,23 +170,23 @@ any log, 9 candidate IDs), Onyxian Warder Hate to 50% (a scripted Dummy
 effect), and every ZG "no ability description" entry (these need a
 description written from their effect/aura columns - not done yet).
 
-## Molten Core trash ([raids/MC.lua](raids/MC.lua))
+## Molten Core trash ([Raids/MC.lua](../Raids/MC.lua))
 
 Status update 2026-08-23, from in-game testing:
 
 - ~~**Flameguard** - `stats` block~~ - **RESOLVED.** Real armor/resistance
   numbers (armor 4441, fire immune, nature 35, frost 0, shadow 51, arcane
-  51) in `raids/MC.lua` as of 2026-08-29 - an earlier note here marked this
+  51) in `Raids/MC.lua` as of 2026-08-29 - an earlier note here marked this
   resolved before the values actually landed; the committed file still had
   `"X"` until this pass.
 - ~~**Firelord -> Incinerate** - damage amount~~ - **RESOLVED** (still no
   matching `Spell.xlsx` entry, so the description text stays a guess).
-  Note: the line in `raids/MC.lua` still literally reads "increased by
+  Note: the line in `Raids/MC.lua` still literally reads "increased by
   25(%)?" - user confirmed this wording is **still unsure**, don't clean
   up the `(%)?` yet.
 - ~~**Lava Reaver -> Lava Grasp**~~ - **RESOLVED, 2026-08-29 (user):** root
   duration is 10 seconds and the ability deals **no damage** - the current
-  line in `raids/MC.lua` is correct as written. (Earlier notes here about
+  line in `Raids/MC.lua` is correct as written. (Earlier notes here about
   "damage still unknown" / "X Nature damage" were wrong - there is no
   damage component.)
 
@@ -198,10 +208,10 @@ Still unsure / hard to find - needs more digging later:
 - **Firelord -> Spawn Lava Spawn -> Fireball** - both the direct hit and
   the DoT damage are unknown. A tentative observed range (~980-1300, vs.
   192-258 in the spell DB) came up in testing but the user is **not
-  confident** in it - left as `X` in `raids/MC.lua`.
+  confident** in it - left as `X` in `Raids/MC.lua`.
 - ~~**Lava Elemental -> Lava Explosion** - damage unknown~~ - **RESOLVED,
   2026-08-29:** 902 to 1202 Fire damage plus a knockback, confirmed via
-  testing (still no `Spell.xlsx` match). Filled into `raids/MC.lua`.
+  testing (still no `Spell.xlsx` match). Filled into `Raids/MC.lua`.
 - ~~**Lava Annihilator -> Double Attack**~~ / ~~**Flame Imp -> Fire
   Nova**~~ - handled in the 2026-08-30 pass above.
 - **Flamewaker (Gehennas add) -> Sunder Armor** - per-stack armor value is
@@ -214,10 +224,10 @@ other two abilities, Core Hound, Ancient Core Hound, Lava Surger, Lava
 Reaver's Strike, Lava Annihilator's Annihilate, Firewalker) has confirmed
 numbers as of this pass.
 
-## Blackwing Lair ([raids/BWL.lua](raids/BWL.lua))
+## Blackwing Lair ([Raids/BWL.lua](../Raids/BWL.lua))
 
 **Combat-log pass 2026-08-29** - `BWL stuff.csv` was cross-matched against
-`BWL.lua`; see [BWL_CSV_Pass.md](BWL_CSV_Pass.md) for the full list. The 6 old
+`BWL.lua`; see [BWL_CSV_Pass.md](../BWL_CSV_Pass.md) for the full list. The 6 old
 "Placeholder" abilities are gone and ~25 more abilities were added/reworded
 with real numbers from Spell.xlsx (its header row is shifted ~2 columns from
 the text data in this export - see the note in AGENTS.md). A handful of custom V+
@@ -263,7 +273,7 @@ not-yet-done rather than "wrong":
 - Blackwing Spellbinder's Arcane Blast: *"priority CC or interrupt
   target."*
 
-## Scarlet Monastery bosses ([raids/SM.lua](raids/SM.lua))
+## Scarlet Monastery bosses ([Raids/SM.lua](../Raids/SM.lua))
 
 **Combat-log pass 2026-08-30** - all 8 SM bosses cross-matched against
 `SM.lua` + Spell.xlsx, from `SM 6 bosses.csv` (Loksey, Brigitte, Vishas,
@@ -282,14 +292,14 @@ Herod's Demoralized was already present and correct.
 
 - ~~**Loksey -> Paralyzing Poison** - per-stack Nature damage unknown.~~ -
   **RESOLVED, 2026-08-29 (user):** 125 to 145 Nature damage per stack
-  every 2 sec, lasts 20 seconds. Filled into `raids/SM.lua`.
+  every 2 sec, lasts 20 seconds. Filled into `Raids/SM.lua`.
 - **Loksey -> Power Shot** - damage still unknown. Spell.xlsx confirms the
   description (spell 35841, pierces + ignores armor) but the damage spell
   (35844 "Power Shot DMG") has base points 0 - needs testing.
 - ~~**Brigitte Abbendis -> (Scarlet Sharpshooter add) -> Explosive Shot**~~ -
   **RESOLVED, 2026-08-29 (user):** 1550 to 2100 Fire damage, knocks back,
   silences for 6 seconds, slows movement speed 50% for 6 seconds. Filled
-  into `raids/SM.lua` (dropped the vague "Concussed, Dazed" wording now
+  into `Raids/SM.lua` (dropped the vague "Concussed, Dazed" wording now
   that the real slow value is known).
 - **Doan (Frost stance) -> Chilled to the Bone -> Frozen Solid** - stun
   duration and per-tick Frost damage still unknown; nested three deep
@@ -301,7 +311,7 @@ Renault Mograine, Fairbanks, and the rest of Loksey/Brigitte/Doan) had
 real numbers, no `X` placeholders found. Remaining SM-boss `X`s: Loksey's
 Power Shot and Doan's Frozen Solid.
 
-## Upper Blackrock Spire ([raids/UBRS.lua](raids/UBRS.lua))
+## Upper Blackrock Spire ([Raids/UBRS.lua](../Raids/UBRS.lua))
 
 Added 2026-08-13 from a real combat log (`UBRS.csv`, 46k rows), filtered
 to `Source GUID` starting `0xF130` (real creatures) and totems excluded,
@@ -344,7 +354,7 @@ as the SM trash pass above.
     RESOLVED 2026-08-23.** A per-stack amount does exist
     (`EffectBasePoints_1` -25, +1 = 24 armor per stack) - it was just
     small relative to the 1000-per-stack rank (24317) used elsewhere;
-    filled in as-is in `raids/UBRS.lua`.
+    filled in as-is in `Raids/UBRS.lua`.
   - Rage Talon Dragonspawn -> **Charge**: raw bonus-damage value (1)
     looks implausibly small next to the near-identical Shield Charge/
     Berserker Charge abilities elsewhere in this file (150-300).
@@ -403,7 +413,7 @@ as the SM trash pass above.
   ability set (e.g. mobs with only Shadow Bolt/Fireball-type abilities
   marked `caster`), not verified in-game.
 
-## Scarlet Monastery trash ([raids/SM.lua](raids/SM.lua))
+## Scarlet Monastery trash ([Raids/SM.lua](../Raids/SM.lua))
 
 Added 2026-08-12 from a real combat log ("Scarlet Monestary Trash (most
 of it).csv" - 23 distinct mobs), cross-matched against `Spell.xlsx` by
@@ -441,7 +451,7 @@ boss adds / non-pulls. Remaining gaps:
   logged) already had correct numbers filled in from a prior,
   undocumented pass - cross-checked against `EffectBasePoints_n+1` and
   confirmed matching, and a `-- CHANGED:` comment was added above the
-  ability list in `raids/SM.lua` documenting the `AuraDescription_enUS`
+  ability list in `Raids/SM.lua` documenting the `AuraDescription_enUS`
   source. **Doppelganger** and **Instability** have no numbers in
   `Spell.xlsx` at all (their `AuraDescription_enUS` is literally just
   "Mirrored Presence." / "Fate remains unknown.") - filled in with that
@@ -457,7 +467,7 @@ boss adds / non-pulls. Remaining gaps:
   or newer `Spell.xlsx` fills these in.
 - ~~**Scarlet Tracking Hound -> Infected Wound** - the raw sheet value (+3
   damage taken) looked implausibly small...~~ - **STALE, 2026-08-29.** The
-  line in `raids/SM.lua` already reads "increases physical damage taken by
+  line in `Raids/SM.lua` already reads "increases physical damage taken by
   3 per stack up to 99 stacks" (matches the Loksey-add copy), i.e. the +3
   value is in use, not `X`. Still not in-game confirmed, but no longer a
   placeholder. (The blue name tint was also removed this pass.)
@@ -466,7 +476,7 @@ boss adds / non-pulls. Remaining gaps:
   real absorb number to find: Mana Shield is mana-bound, not absorb-capped
   (the billion is a Blizzard "effectively unlimited" placeholder). User
   confirmed the Sorcerer casts it once at the pull and it holds until his
-  mana runs out - effectively the whole fight. `raids/SM.lua` now says
+  mana runs out - effectively the whole fight. `Raids/SM.lua` now says
   exactly that, with no number. Nothing left to do here.
 - **Scarlet Protector -> Judgement of Light** - RESOLVED - heal amount
   (875 to 1095) pulled from linked spell 36071 in Spell.xlsx.
@@ -484,7 +494,7 @@ boss adds / non-pulls. Remaining gaps:
   **Update 2026-08-29:** re-scanned `SM_TRASH_MOBS` - **no `X seconds` /
   `X yards` / `X damage` remain in any trash ability line.** The only `X`
   placeholders left in SM trash are the `stats = {...}` armor/resistance
-  blocks (all 20 mobs). The 4 remaining ability-text `X`s in `raids/SM.lua`
+  blocks (all 20 mobs). The 4 remaining ability-text `X`s in `Raids/SM.lua`
   are all on bosses/boss-adds: Loksey -> Paralyzing Poison ("X Nature
   damage"), Loksey -> Power Shot ("X damage"), Brigitte's Scarlet
   Sharpshooter add -> Explosive Shot, and Doan (Frost) -> Chilled to the
@@ -538,7 +548,7 @@ shown. Applied to SM trash, mob classifications confirmed with the user:
   nuke kits, the healer casters, Diviner) have no always-on passive worth
   a heading and were left without one.
 
-## Zul'Gurub trash ([raids/ZG.lua](raids/ZG.lua))
+## Zul'Gurub trash ([Raids/ZG.lua](../Raids/ZG.lua))
 
 Added 2026-08-13 from a real combat log ("ZG Spell GO.csv" - 81k rows),
 filtered to `0xF130`-prefixed creature GUIDs and cross-matched against
@@ -671,7 +681,7 @@ testing in-game.
   empty for several of them (Hysteria, Blood Siphon, Corrupted Blood), so
   that wording predates this CSV pass and wasn't re-verified against it.
 
-## Lower Blackrock Spire ([raids/LBRS.lua](raids/LBRS.lua))
+## Lower Blackrock Spire ([Raids/LBRS.lua](../Raids/LBRS.lua))
 
 Added 2026-08-13 from a real combat log (`LBRS.csv`, 27k rows), filtered
 to `Source GUID` starting `0xF130` (real creatures), shaman totems
@@ -777,7 +787,7 @@ above.
   ability set (e.g. mobs with only Shadow Bolt/Fireball-type abilities
   marked `caster`), not verified in-game.
 
-## Onyxia's Lair ([raids/Onyxia.lua](raids/Onyxia.lua))
+## Onyxia's Lair ([Raids/Onyxia.lua](../Raids/Onyxia.lua))
 
 Added 2026-08-13 from a real combat log (`Onyxia.csv`, 13k rows), same
 methodology as the other passes above. Onyxia herself already had a full
@@ -811,7 +821,7 @@ were new.
   generic Dazed effect for this mob, no real cast logged.
   - No `stats` added - not present in the log, 100% untested.
 
-## Emerald Dragons ([raids/EmeraldDragons.lua](raids/EmeraldDragons.lua))
+## Emerald Dragons ([Raids/EmeraldDragons.lua](../Raids/EmeraldDragons.lua))
 
 **2026-08-29:** user confirmed the V+ Dragons of Nightmare are still
 identical to Classic, so the whole file was refilled with real numbers from

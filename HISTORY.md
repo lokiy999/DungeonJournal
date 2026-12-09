@@ -5,8 +5,8 @@ Written 2026-10-22, after the repo moved from the Addon Tickering client's `Inte
 The next goal is to show DungeonJournal's abilities on **db.lokiy.dev**, linked by spell ID and NPC
 (creature) ID — see `..\..\MAP.md` and `..\..\docs\PLAN.md`.
 
-Detailed per-item notes live in `TODO_Raid_Data.md` (it grew into a log of every data pass, not just open
-items), `BWL_CSV_Pass.md` and `SPELL_DATA_WORKFLOW.md`. `AGENTS.md` is the architecture reference.
+Open items in detail: `docs/TODO.md`. Notes from every data pass up to 2026-12-09: `docs/TODO_DONE.md`
+(was `TODO_Raid_Data.md`), `BWL_CSV_Pass.md` and `SPELL_DATA_WORKFLOW.md`. `AGENTS.md` is the architecture reference.
 
 ---
 
@@ -35,7 +35,7 @@ Built:
   (icon/flags/stats/abilities) so the boss panel code is reused.
 - Collapsible trash separators (gold, collapsed by default, per-raid colour) for packs that pull together;
   grouped packs get `grouped = true` for extra indent.
-- `RAIDS` split into `raids/*.lua`, each `table.insert`-ing into `DungeonJournal_Raids`; a mob registry +
+- `RAIDS` split into `Raids/*.lua`, each `table.insert`-ing into `DungeonJournal_Raids`; a mob registry +
   `*_BOSS_ORDER` / pull-order lists so packs can be reordered without copying data.
 - Trash rosters from combat logs for SM, UBRS, ZG, LBRS; real MC/BWL trash.
 - Trash tab hides raids without trash.
@@ -135,19 +135,17 @@ Decisions recorded in `CLAUDE.md`:
 
 ## Still open
 
-- **spellId for the last ~95 abilities** — 2026-10-23 passes filled 496 more (954 in total) from the
-  mob's own combat-log line, a unique name on lokiy.dev/spells, or numbers matching one candidate's data.
-  19 have a `-- spellId: uncertain` note (two IDs in the mob's own log); 76 are listed in
-  `SPELLID_OPEN.md` (several same-named spells, nothing in the line to tell them apart).
-- **pfQuest-only creature IDs** (13, listed in section 6) are classic IDs: confirm them when a log of
-  those fights exists (Vanilla+ re-numbered SM; others could be re-numbered too).
-- **Merge `raid-data-todo` into `main`** (36+ commits ahead) once Lokiy has checked the Sep 30 / Oct 22
-  data passes in-game. The `Tactics` branch is fully merged and can be deleted too.
-- **Project docs:** the shared convention is `docs/CHANGES.md`, `docs/TODO.md`, `docs/TODO_DONE.md`; this
-  repo still uses `TODO_Raid_Data.md` (mixed log + open items). Splitting it is open.
-- **Data still missing** (details in `TODO_Raid_Data.md`): 124 lines still hold an `X` placeholder (ability lines and stats);
-  most of those are trash `stats` blocks (ZG/UBRS/LBRS/SM); Emerald Dragons' own resistances and portraits,
-  Hederine, BWL wording pass, a few MC trash items (Firelord Fireball, Lava Annihilator Double Attack
-  interval, Flame Imp Fire Nova).
-- Big research files in the repo folder (`Spell.xlsx`, combat-log CSVs, `.docx`) could move to `data\` /
-  `logs\` per the shared layout.
+Details for each item: [docs/TODO.md](docs/TODO.md) (checked against the raid files 2026-12-09).
+
+- **Merge `raid-data-todo` into `main`** (48 commits ahead) once Lokiy has checked the Sep 30 / Oct 22 data
+  passes in game; then delete the fully merged `Tactics` branch.
+- **In game (Lokiy):** Trash tab without World Bosses / Emerald Dragons; Prophecy: Doppelganger and Instability;
+  Lava Spawn Fireball damage; Incinerate's "25(%)?" wording; Krixix Death Ray's 30 sec stun.
+- **spellId for 99 abilities:** 76 in `SPELLID_OPEN.md`, 23 with a `-- spellId: uncertain` note.
+- **`X` in 10 ability lines** (BWL 2, LBRS 2, MC 1, SM 1, UBRS 2, ZG 2): not in the spell data, need a log or
+  testing.
+- **Trash `stats` are `"X"` for 119 mobs** (ZG 38, LBRS 35, UBRS 25, SM 20, Onyxia 1).
+- **Untested:** Lethon / Emeriss / Taerar stats copy Ysondre's; BWL trash flags / roles / stats; trash pull order
+  for SM, ZG, UBRS, LBRS; placeholder bosses Jed Runewatcher and Urok Doomhowl; 13 pfQuest-only creature IDs.
+- **Portraits:** 51 entries on the `temp` icon; the BWL boss `.blp` portraits are missing.
+- Big research files in the PC repo folder could move to the hub's `data\` / `logs\`.

@@ -9,3 +9,12 @@ One line per change under its date (`## YYYY-MM-DD`), newest date at the bottom.
 
 - Nameless Hermit (ZG) gets npcId 25030, found by the Database chat in the ZG combat-log CSVs and the client's
   creature cache (sim MINOR 2026-10-28); off "Still open". Re-exported `dungeonjournal.json` to the server.
+
+## 2026-12-09
+
+- Docs: `TODO_Raid_Data.md` (log and open items mixed) split into `docs/TODO.md` (what's still open, rebuilt from
+  the raid files: 99 abilities without a solid spellId, `X` in 10 ability lines, 119 trash `stats` blocks, untested
+  data, portraits) and `docs/TODO_DONE.md` (the old notes, kept as written). HISTORY.md "Still open" rewritten to
+  match: Lady Hederine (has data), the BWL wording pass (done) and MC's Double Attack / Fire Nova (filled) are off
+  the list. References updated in CLAUDE.md, AGENTS.md, SPELL_DATA_WORKFLOW.md and raid-file comments;
+  `raids/` -> `Raids/` in the docs (the folder's real name).

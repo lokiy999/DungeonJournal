@@ -32,7 +32,7 @@ local LBRS_BOSS_ORDER = {
 -- methodology used for MC/BWL/SM/UBRS/ZG's trash tables. Pull order/
 -- grouping is NOT known from that log (it's a flat event list, no pull
 -- boundaries), so this is just every distinct mob that logged an ability,
--- in no particular order - see TODO_Raid_Data.md. Shaman totems (Magma
+-- in no particular order - see docs/TODO_DONE.md. Shaman totems (Magma
 -- Totem, Mana Spring Totem, Searing Totem, Stoneclaw Totem, Strength of
 -- Earth Totem, Fire Nova Totem [player-cast]) and raw unresolved GUIDs
 -- were excluded - they're player pets/totems, not real LBRS mobs.
@@ -1404,7 +1404,7 @@ local LBRS_BOSSES = {
         npcId = 9196,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (LBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {{
             name = "Sunder Armor",
             spellId = 24317,
@@ -1463,7 +1463,7 @@ local LBRS_BOSSES = {
         npcId = 9236,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (LBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {{
             -- CHANGED: duration confirmed from Spell.xlsx (spell 34420) + SpellDuration.csv lookup - not in-game tested.
             name = "Lingering Death",
@@ -1502,7 +1502,7 @@ local LBRS_BOSSES = {
         npcId = 9237,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (LBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {{
             name = "Throw Axe",
             spellId = 16075,
@@ -1552,7 +1552,7 @@ local LBRS_BOSSES = {
         npcId = 10596,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (LBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {{
             name = "Intoxication",
             spellId = 34422,
@@ -1590,7 +1590,7 @@ local LBRS_BOSSES = {
         icon = "Interface\\Icons\\temp",
         -- CHANGED: no combat data for Urok Doomhowl in LBRS.csv (no "Urok Doomhowl" source
         -- with a 0xF130-prefixed GUID logged any ability) - left as placeholder, see
-        -- TODO_Raid_Data.md.
+        -- docs/TODO_DONE.md.
         abilities = {{
             name = "Urok Doomhowl's Ability",
             icon = "Interface\\Icons\\temp",
@@ -1603,7 +1603,7 @@ local LBRS_BOSSES = {
         npcId = 9736,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (LBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {{
             name = "Stun Bomb",
             spellId = 16497,
@@ -1641,7 +1641,7 @@ local LBRS_BOSSES = {
         npcId = 10220,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (LBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {{
             name = "Mighty Blow",
             spellId = 14099,
@@ -1678,7 +1678,7 @@ local LBRS_BOSSES = {
         npcId = 10268,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (LBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {{
             -- CHANGED: duration confirmed from Spell.xlsx (spell ambiguous rank, but value agrees across all matching ranks) + SpellDuration.csv lookup - not in-game tested.
             name = "Infected Bite",
@@ -1717,7 +1717,7 @@ local LBRS_BOSSES = {
         npcId = 9568,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (LBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {{
             -- CHANGED: duration confirmed from Spell.xlsx (spell 20229) + SpellDuration.csv lookup - not in-game tested.
             name = "Blast Wave",

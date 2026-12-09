@@ -31,7 +31,7 @@ local UBRS_BOSS_ORDER = {
 -- for icons/descriptions, the same methodology used for SM_TRASH_ORDER. Pull
 -- order/grouping is NOT known from that log (flat event list, no pull
 -- boundaries), so this is just every distinct mob that logged an ability, in
--- no particular order - see TODO_Raid_Data.md.
+-- no particular order - see docs/TODO_DONE.md.
 local UBRS_TRASH_ORDER = {
     "blackhand_assassin",
     "blackhand_dreadweaver",
@@ -1092,7 +1092,7 @@ local UBRS_BOSSES = {
         npcId = 9816,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (UBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {
         {
             name = "Emberseer Growing",
@@ -1133,7 +1133,7 @@ local UBRS_BOSSES = {
         npcId = 10264,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (UBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {
         {
             name = "Conflagration",
@@ -1176,7 +1176,7 @@ local UBRS_BOSSES = {
         npcId = 10899,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (UBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {
         {
             -- CHANGED: duration confirmed from Spell.xlsx (spell ambiguous rank, but value agrees across all matching ranks) + SpellDuration.csv lookup - not in-game tested.
@@ -1215,7 +1215,7 @@ local UBRS_BOSSES = {
         npcId = 10509,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: no combat data for Jed Runewatcher in UBRS.csv - left as placeholder,
-        -- see TODO_Raid_Data.md.
+        -- see docs/TODO_DONE.md.
         abilities = {{
             name = "Jed Runewatcher's Ability",
             icon = "Interface\\Icons\\temp",
@@ -1228,7 +1228,7 @@ local UBRS_BOSSES = {
         npcId = 10429,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (UBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {
         {
             name = "Cleave",
@@ -1291,7 +1291,7 @@ local UBRS_BOSSES = {
         npcId = 10339,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (UBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {
         {
             name = "Chromatic Chaos",
@@ -1346,7 +1346,7 @@ local UBRS_BOSSES = {
         npcId = 10430,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (UBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {
         {
             name = "Berserker Charge",
@@ -1415,7 +1415,7 @@ local UBRS_BOSSES = {
         npcId = 10363,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (UBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {
         {
             -- CHANGED: duration confirmed from Spell.xlsx (spell ambiguous rank, but value agrees across all matching ranks) + SpellDuration.csv lookup - not in-game tested.
@@ -1485,7 +1485,7 @@ local UBRS_BOSSES = {
         npcId = 16042,
         icon = "Interface\\Icons\\temp",
         -- CHANGED: real abilities from a combat log (UBRS.csv), cross-matched against
-        -- Spell.xlsx by exact Spell ID - see TODO_Raid_Data.md for gaps left as X.
+        -- Spell.xlsx by exact Spell ID - see docs/TODO_DONE.md for gaps left as X.
         abilities = {
         {
             name = "Enrage",

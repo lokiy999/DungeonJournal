@@ -28,7 +28,7 @@ with three views:
 ```
 DungeonJournal.toc     Addon manifest: interface version, metadata, file/asset load list
 DungeonJournal.lua     Config, BOSS_FLAGS, UI, rebuild functions, slash command
-raids/*.lua            One file per raid; each appends its raid table to the
+Raids/*.lua            One file per raid; each appends its raid table to the
                         shared DungeonJournal_Raids global (== RAIDS)
 Icons/*.blp            Boss portrait textures actually loaded by the client
 Icons/PNG Files/*.png  Source art (not loaded in-game; keep in sync when adding icons)
@@ -48,7 +48,7 @@ code in the matching section:
    icon-slot mechanism.
 3. **`ICON_ExplainationS`** — icon legend rows for the Explaination view.
 4. **`RAIDS`** — the content database: `raids -> { bosses, trash } -> abilities / adds -> abilities`.
-   Lives in `raids/*.lua`, one file per raid (loaded via the `.toc` before
+   Lives in `Raids/*.lua`, one file per raid (loaded via the `.toc` before
    `DungeonJournal.lua`, each `table.insert`-ing into the shared
    `DungeonJournal_Raids` global); `DungeonJournal.lua` just does
    `local RAIDS = DungeonJournal_Raids`.
@@ -64,7 +64,7 @@ code in the matching section:
 
 ### Data model
 
-Add content by editing the relevant raid's file under `raids/` only; the UI is
+Add content by editing the relevant raid's file under `Raids/` only; the UI is
 fully data-driven. Each file is a `table.insert(DungeonJournal_Raids, { ... })`
 call — edit the `{ ... }` raid table, same shape as before the split:
 
@@ -282,7 +282,7 @@ Fix these deliberately, not incidentally, and mention them in the commit message
   a combat log on 2026-08-29, and a further ~25 abilities added / reworded from the
   same log - see `BWL_CSV_Pass.md`). A handful of custom Vanilla+ effects
   (Shrink/Death Ray, Ice Sprinkler, Dragon sickness, ...) still say "needs
-  testing". Scarlet Monastery is fully documented. Per-raid gaps: `TODO_Raid_Data.md`.
+  testing". Scarlet Monastery is fully documented. Per-raid gaps: `docs/TODO.md`.
 - **Spell.xlsx column quirk:** in this export the header row is misaligned with
   the data by ~2 columns in the text region - the real English `Description` /
   `AuraDescription` text sits ~2 columns right of where those headers say (under
@@ -298,8 +298,8 @@ Fix these deliberately, not incidentally, and mention them in the commit message
   spell ID (strip the `$s1`/`$o1`/`$d` formula tokens in `Description_enUS`). Most
   trash `stats` (armor/resistances) are still estimates or `"X"` — the resistance
   sheets only cover bosses and their in-encounter adds, not hallway trash — and
-  `flags` (mob type tags) are general-knowledge guesses throughout. `TODO_Raid_Data.md`
-  has the per-raid sourcing notes and the list of what's still unverified.
+  `flags` (mob type tags) are general-knowledge guesses throughout. `docs/TODO_DONE.md`
+  has the per-raid sourcing notes, `docs/TODO.md` the list of what's still unverified.
 - Resistance-school immunity is shown once, on the `stats` line (e.g. `fire = "immune"`) -
   do not also add a `BOSS_FLAGS` entry like `immune_fire` for it; that flag type was
   removed as redundant. `immune_poly` is the one exception (Polymorph immunity isn't a
