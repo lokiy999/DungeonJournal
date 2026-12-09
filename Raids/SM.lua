@@ -1382,8 +1382,10 @@ local SM_BOSSES = {
             icon = "Interface\\Icons\\Spell_Nature_StrangleVines",
             warning = true,
             roles = {"healer"},
+            -- CHANGED 2026-12-09 (Lokiy, in game): added the line that the explosion is currently bugged.
             lines = {"Roots a player and deals 20% of their maximum health as Nature damage every second for 8 seconds.",
-                     "When the roots collapse, thorns explode outward to all targets in Line of Sight dealing 5380 to 6180 damage and stunning for 2 seconds."}
+                     "When the roots collapse, thorns explode outward to all targets in Line of Sight dealing 5380 to 6180 damage and stunning for 2 seconds.",
+                     "Currently bugged: there is no need to break line of sight for the explosion."}
         }, {
             name = "Fists of Fire",
             spellId = 35946,
@@ -1409,7 +1411,8 @@ local SM_BOSSES = {
             name = "Grip Break",
             spellId = 35948,
             icon = "Interface\\Icons\\Ability_Warrior_Disarm",
-            lines = {"Disarms the target for 6 seconds."}
+            -- CHANGED 2026-12-09 (Lokiy, in game): hits everyone within 5 yards of him (was "Disarms the target").
+            lines = {"Disarms everyone within 5 yards of him for 6 seconds."}
         }, {
             name = "Kick",
             spellId = 35949,
