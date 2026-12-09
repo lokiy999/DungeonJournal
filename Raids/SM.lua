@@ -1316,15 +1316,20 @@ local SM_BOSSES = {
             lines = {"After 3 minutes Herod cast Death Wish Increasing his attack speed by 50% and crit chance by 15% for 3 min, but also taking 15% more damage."}
         }, {
             -- spellId: uncertain - the combat log has 35907 / 35908 for this mob under this name.
+            -- CHANGED 2026-12-09 (Lokiy, in game): added the yell, the pull-in on cast and the growing
+            -- radius. The ~10 yd range is Lokiy's estimate, not confirmed.
             name = "Bladestorm",
             icon = "Interface\\Icons\\ability_whirlwind",
             warning = true,
-            lines = {"Attacks nearby enemies in a whirlwind of steel that lasts 10 sec., inflicting 50%? weapon damage every 0.5 sec. Herod is immune during this time."}
+            lines = {"Attacks nearby enemies in a whirlwind of steel that lasts 10 sec., inflicting 50%? weapon damage every 0.5 sec. Herod is immune during this time.",
+                     "He yells 'Light give me strength' when he casts it. On the cast (not during the whirlwind), every player further than about 10 yards away is pulled in to him.",
+                     "Each Bladestorm reaches further than the one before."}
         }, {
             name = "Blades of Light",
             spellId = 35917,
             icon = "Interface\\Icons\\ability_whirlwind",
-            lines = {"Every 10-15 seconds Herod yells 'Blades of Light' and after 2 seconds deals 125% weapon damage (and a bleed?) to all enemies within 8 yards."}
+            -- CHANGED 2026-12-09 (Lokiy, in game): it does leave a bleed (was "(and a bleed?)").
+            lines = {"Every 10-15 seconds Herod yells 'Blades of Light' and after 2 seconds deals 125% weapon damage and a bleed to all enemies within 8 yards."}
         }, {
             name = "Enrage",
             spellId = 35928,

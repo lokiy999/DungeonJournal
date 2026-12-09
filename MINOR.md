@@ -20,3 +20,5 @@ One line per change under its date (`## YYYY-MM-DD`), newest date at the bottom.
   `raids/` -> `Raids/` in the docs (the folder's real name).
 - docs/TODO.md: Brigitte's missing melee adds, the phase 2 horses and her charge interval (found while writing her
   tactics with Lokiy).
+- SM Herod (Lokiy, in game): Bladestorm gets its yell, the pull-in of players further than ~10 yd on the cast
+  (range unconfirmed) and its growing radius; Blades of Light does leave a bleed.
