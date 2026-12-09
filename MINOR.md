@@ -22,3 +22,4 @@ One line per change under its date (`## YYYY-MM-DD`), newest date at the bottom.
   tactics with Lokiy).
 - SM Herod (Lokiy, in game): Bladestorm gets its yell, the pull-in of players further than ~10 yd on the cast
   (range unconfirmed) and its growing radius; Blades of Light does leave a bleed.
+- SM Herod: Bladestorm 50% weapon damage confirmed and 2.7 sec cast added; Echo Clap radius 50 yards (was 30?). From Lokiy in game.

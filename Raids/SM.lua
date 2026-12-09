@@ -1308,7 +1308,8 @@ local SM_BOSSES = {
             spellId = 35918,
             icon = "Interface\\Icons\\spell_nature_thunderclap",
             warning = true,
-            lines = {"Herod interrupts all cast casting within 30? yards every ~10 seconds and prevent spells cast from that school for 5 seconds. Also dealing 300 to 500 damage."}
+            -- CHANGED 2026-12-09 (Lokiy, in game): radius is 50 yards (was "30?").
+            lines = {"Herod interrupts all cast casting within 50 yards every ~10 seconds and prevent spells cast from that school for 5 seconds. Also dealing 300 to 500 damage."}
         }, {
             name = "Death Wish",
             spellId = 35919,
@@ -1316,13 +1317,14 @@ local SM_BOSSES = {
             lines = {"After 3 minutes Herod cast Death Wish Increasing his attack speed by 50% and crit chance by 15% for 3 min, but also taking 15% more damage."}
         }, {
             -- spellId: uncertain - the combat log has 35907 / 35908 for this mob under this name.
+            -- CHANGED 2026-12-09 (Lokiy, in game): 50% weapon damage confirmed (was "50%?"); 2.7 sec cast.
             -- CHANGED 2026-12-09 (Lokiy, in game): added the yell, the pull-in on cast and the growing
             -- radius. The ~10 yd range is Lokiy's estimate, not confirmed.
             name = "Bladestorm",
             icon = "Interface\\Icons\\ability_whirlwind",
             warning = true,
-            lines = {"Attacks nearby enemies in a whirlwind of steel that lasts 10 sec., inflicting 50%? weapon damage every 0.5 sec. Herod is immune during this time.",
-                     "He yells 'Light give me strength' when he casts it. On the cast (not during the whirlwind), every player further than about 10 yards away is pulled in to him.",
+            lines = {"Attacks nearby enemies in a whirlwind of steel that lasts 10 sec., inflicting 50% weapon damage every 0.5 sec. Herod is immune during this time.",
+                     "He yells 'Light give me strength' when he starts casting it; the cast takes 2.7 sec. When the cast finishes (not during the whirlwind), every player further than about 10 yards away is pulled in to him.",
                      "Each Bladestorm reaches further than the one before."}
         }, {
             name = "Blades of Light",
